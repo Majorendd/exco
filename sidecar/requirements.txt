@@ -1,0 +1,8 @@
+# The exco sidecar imports the extgrab package (a sibling checkout, see README).
+# Install extgrab's dependencies first:
+#   pip install -r ..\extgrab\requirements.txt
+# These are only needed when running the sidecar standalone:
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+patchright>=1.0
