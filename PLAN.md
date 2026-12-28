@@ -80,7 +80,8 @@ Svelte), WebView2 på Windows.
   filnamn/%/hastighet/nedladdningstext; spelaren börjar spela och overlayn försvinner;
   cachen rensad, startsidan återställd). `npx tsc --noEmit`, `npx vite build`, `cargo check`
   gröna.
-- **GitHub:** privat repo `Majorendd/exco` med MIT-licens. `docs/banner.png` (1280×640,
+- **GitHub:** publikt repo `Majorendd/exco` med MIT-licens (ändrat från privat till publikt
+  2026-12-28). `docs/banner.png` (1280×640,
   renderad ur `E:\temp\opencode\banner\banner.html` med riktiga app-skärmdumpar – hero +
   Dune-detaljmodal, mörk filmisk stil med gradientaccent) ligger som README-toppbild och
   kandidat till Social preview. Release **v0.1.0 — Developer Preview** (pre-release, tagg
