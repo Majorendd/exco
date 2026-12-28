@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.png" alt="exco – stream movies & shows from ext.to" width="100%" />
+</p>
+
 # exco
 
 A dark, Popcorn Time–style desktop app that streams movies and TV episodes from
@@ -92,6 +96,7 @@ src/                  React UI (Home, Search, Season, Player, Settings; componen
 src-tauri/            Rust backend (commands, streaming, subtitles, mpv, sidecar, catalog, config)
 sidecar/              Python bridge (newline-delimited JSON) reusing extgrab
 bin/                  local mpv/ffprobe binaries (git-ignored)
+docs/                 GitHub banner / social preview image (1280x640)
 PLAN.md               architecture notes and verification log (Swedish)
 ```
 
