@@ -80,9 +80,14 @@ Svelte), WebView2 på Windows.
   filnamn/%/hastighet/nedladdningstext; spelaren börjar spela och overlayn försvinner;
   cachen rensad, startsidan återställd). `npx tsc --noEmit`, `npx vite build`, `cargo check`
   gröna.
-- **GitHub:** repot publiceras som privat repo `Majorendd/exco` med MIT-licens; `bin/`
-  (mpv.exe ~123 MB m.fl.) och byggartefakter ignoreras i git, `extgrab` ingår inte utan
-  förblir ett syskonprojekt (se README).
+- **GitHub:** privat repo `Majorendd/exco` med MIT-licens. `docs/banner.png` (1280×640,
+  renderad ur `E:\temp\opencode\banner\banner.html` med riktiga app-skärmdumpar – hero +
+  Dune-detaljmodal, mörk filmisk stil med gradientaccent) ligger som README-toppbild och
+  kandidat till Social preview. Release **v0.1.0 — Developer Preview** (pre-release, tagg
+  `v0.1.0` = commit `acd966c`) med release-notes (highlights, krav, kända begränsningar,
+  verifiering) och asset `exco-banner.png`; källkodspreview utan installer (GitHub-skript
+  `ghpublish.py`/`ghrelease.py` i `E:\temp\opencode`). `bin/` (mpv.exe ~123 MB m.fl.) och
+  byggartefakter ignoreras i git; `extgrab` ingår inte utan är syskonprojekt (se README).
 
 ### Status 2026-12-27 (kväll): inbäddad mpv-spelare, helengelsk UI, Chrome helt dold
 
